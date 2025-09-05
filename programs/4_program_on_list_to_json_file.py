@@ -1,0 +1,28 @@
+"""
+From the given data,
+
+extract
+
+IP
+DATE
+URL
+
+create list
+
+then
+
+write to log_report_2.json
+
+Expected list:
+-----------------
+my_list =
+[
+    ('123.123.123.123', '26/Apr/2000', 'http://www.jafsoft.com/asctortf/'),
+    ('123.123.123.123','26/Apr/2000','http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF'),
+    ('123.123.123.123', '26/Apr/2000', 'http://www.jafsoft.com/asctortf/'),
+    ('123.123.123.123', '26/Apr/2000', 'http://www.jafsoft.com/asctortf/'),
+    ('123.123.123.123', '26/Apr/2000', 'http://www.jafsoft.com/asctortf/'),
+    ('123.123.123.123', '26/Apr/2000', 'http://www.jafsoft.com/asctortf/')
+]
+-----------------
+"""
